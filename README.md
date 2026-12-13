@@ -2,7 +2,7 @@
 
 在本地组合文字与图片，生成 generateContent 请求并查看响应文本路径。
 
-[打开工具](https://modb-api.github.io/gemini-api-examples/) · [English](README.en.md) · [ModbAPI 模型和价格](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=gemini-api-examples&utm_content=readme)
+[打开工具](https://kit.modbapi.com/gemini-api-examples/) · [English](README.en.md) · [ModbAPI 模型和价格](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=gemini-api-examples&utm_content=readme)
 
 ## 示例
 
@@ -16,4 +16,4 @@
 
 ## 配套资源
 
-[模型指南](https://modb-api.github.io/ai-model-guide/) · [DeepSeek OCR 和视觉问答：表格抽取怎么验收？](https://modb-api.github.io/ai-model-guide/guide-ocr-table.html) · [deepseek-ocr](https://modb-api.github.io/ai-model-guide/deepseek-ocr.html) · [gemini-3.5-flash](https://modb-api.github.io/ai-model-guide/gemini-3.5-flash.html) · [图片尺寸与比例计算器](https://modb-api.github.io/ai-image-size-calculator/) · [API 请求组装台](https://modb-api.github.io/ai-api-playground/)
+[模型指南](https://guide.modbapi.com/) · [DeepSeek OCR 和视觉问答：表格抽取怎么验收？](https://guide.modbapi.com/guide-ocr-table.html) · [deepseek-ocr](https://guide.modbapi.com/deepseek-ocr.html) · [gemini-3.5-flash](https://guide.modbapi.com/gemini-3.5-flash.html) · [图片尺寸与比例计算器](https://kit.modbapi.com/ai-image-size-calculator/) · [API 请求组装台](https://kit.modbapi.com/ai-api-playground/)
