@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Gemini 多模态示例 · Gemini multimodal examples | ModbAPI</title>
+    <meta
+      name="description"
+      content="在本地组合文字与图片，生成 generateContent 请求并查看响应文本路径。"
+    />
+    <link
+      rel="canonical"
+      href="https://modb-api.github.io/gemini-api-examples/"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Gemini 多模态示例" />
+    <meta
+      property="og:description"
+      content="在本地组合文字与图片，生成 generateContent 请求并查看响应文本路径。"
+    />
+    <meta
+      property="og:url"
+      content="https://modb-api.github.io/gemini-api-examples/"
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Gemini multimodal examples" />
+    <meta
+      name="twitter:description"
+      content="在本地组合文字与图片，生成 generateContent 请求并查看响应文本路径。"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Gemini 多模态示例",
+        "alternateName": "Gemini multimodal examples",
+        "description": "在本地组合文字与图片，生成 generateContent 请求并查看响应文本路径。",
+        "url": "https://modb-api.github.io/gemini-api-examples/",
+        "inLanguage": "zh-CN",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any",
+        "isAccessibleForFree": true
+      }
+    </script>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <main>
+      <nav>
+        <a href="https://modb-api.github.io/ai-model-guide/"
+          ><b>M</b> ModbAPI　/　工具 17</a
+        ><a href="https://github.com/Modb-API/gemini-api-examples">GitHub ↗</a>
+      </nav>
+      <header>
+        <small>GEMINI MULTIMODAL EXAMPLES</small>
+        <h1>Gemini 多模态示例</h1>
+        <p>
+          在本地组合文字与图片，生成 generateContent 请求并查看响应文本路径。
+        </p>
+      </header>
+      <section>
+        <form>
+          <label
+            >识别要求<textarea rows="2" maxlength="20000" required>
+描述画面中的颜色。看不清时请明确说明。</textarea></label
+          ><label
+            >输入类型<select>
+              <option>自带 1×1 PNG 样本</option>
+              <option>仅文字</option>
+              <option>本地图片</option>
+            </select></label
+          ><label
+            >PNG / JPEG / WebP，最多 2 MiB<input
+              type="file"
+              accept="image/png,image/jpeg,image/webp"
+          /></label>
+          <div class="actions"><button type="reset">恢复示例</button></div>
+        </form>
+        <aside>
+          <div class="actions">
+            <small>结果预览</small><button id="copy">复制结果</button>
+          </div>
+          <h2 id="headline" aria-live="polite"></h2>
+          <pre id="output"></pre>
+          <p id="tip"></p>
+          <span id="status" role="status"></span>
+        </aside>
+      </section>
+      <article>
+        <div>
+          <h2>用示例核对结果</h2>
+          <p>
+            自带样本只用于检查图片编码结构。选择「本地图片」后加载自己的文件，检查
+            mime_type 和 data，再核对模型返回的文字。
+          </p>
+        </div>
+        <div>
+          <h2>使用要点</h2>
+          <p>
+            图片数据只在当前页转换。复制的 JSON 包含整张图片的
+            Base64。响应中的多个 parts 可能分别包含文字或其他媒体，请逐个判断。
+          </p>
+        </div>
+      </article>
+      <h2>配套工具与教程</h2>
+      <div class="links">
+        <a href="https://modb-api.github.io/ai-model-guide/">模型指南 ↗</a
+        ><a
+          href="https://modb-api.github.io/ai-model-guide/guide-ocr-table.html"
+          >DeepSeek OCR 和视觉问答：表格抽取怎么验收？ ↗</a
+        ><a href="https://modb-api.github.io/ai-model-guide/deepseek-ocr.html"
+          >deepseek-ocr ↗</a
+        ><a
+          href="https://modb-api.github.io/ai-model-guide/gemini-3.5-flash.html"
+          >gemini-3.5-flash ↗</a
+        ><a href="https://modb-api.github.io/ai-image-size-calculator/"
+          >图片尺寸与比例计算器 ↗</a
+        ><a href="https://modb-api.github.io/ai-api-playground/"
+          >API 请求组装台 ↗</a
+        >
+      </div>
+      <footer>
+        <span>仅生成示例，外部执行 API 请求可能计费。</span
+        ><a
+          href="https://modbapi.com/zh/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=gemini-api-examples&amp;utm_content=tool"
+          >在 ModbAPI 核对模型和定价 ↗</a
+        >
+      </footer>
+    </main>
+  </body>
+</html>
